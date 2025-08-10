@@ -1,11 +1,11 @@
-package com.demos;
+package com.nit.demo;
 
-public class Hello {
+public class Demo {
 
 	private String name;
 	private int id;
 	
-	public Hello(String name, int id) {
+	public Demo(String name, int id) {
 		super();
 		this.name = name;
 		this.id = id;
